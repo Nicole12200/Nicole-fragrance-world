@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#2b1148"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Nicole Fragrance World | Perfumes, body sprays and oils in Nigeria</title>
+<meta name="description" content="Shop original-quality perfumes, Arabian fragrances, body sprays and roll-on oils from Nicole Fragrance World. Pay securely online and get delivery across Nigeria.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css">
+</head><body>
+<div class="top">Pay securely with Paystack. Delivery across Nigeria.</div>
+<header class="site"><div class="wrap">
+  <a class="logo" href="/">Nicole Fragrance World<small>Perfumes and oils</small></a>
+  <nav class="main" aria-label="Main"><a href="#shop">Shop</a><a href="#favourites">Favourites</a><a href="#contact">Contact</a></nav>
+  <button class="cart-btn" id="openCart" aria-label="Open cart">Cart <b id="cartCount">0</b></button>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Smell like you meant to.</h1>
+    <p>Arabian oud, sweet gourmands, fresh body sprays and pocket-size roll-on oils. Choose a scent, pay securely, and we deliver to your door.</p>
+    <div class="cta"><a class="btn" href="#shop">Shop perfumes</a><a class="btn ghost" id="heroWa" href="#contact">Ask on WhatsApp</a></div>
+  </div>
+  <div class="arch"><img id="heroImg" alt="Featured perfume" width="380" height="475"></div>
+</div></section>
+
+<section class="block" id="favourites" hidden><div class="wrap">
+  <h2 class="title">Customer favourites</h2><p class="sub">The ones people keep coming back for.</p>
+  <div class="rail" id="rail"></div>
+</div></section>
+
+<section class="block" id="shop" style="padding-top:8px"><div class="wrap">
+  <h2 class="title">Shop all fragrances</h2><p class="sub" id="countLine">Loading the collection…</p>
+  <div class="tools">
+    <div class="search"><label class="sr" for="q">Search perfumes</label><input id="q" type="search" placeholder="Search by name, brand or scent" autocomplete="off"></div>
+    <select class="sort" id="sort" aria-label="Sort products"><option value="feat">Recommended</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+    <div class="chips" id="chips" role="group" aria-label="Collections"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+</main>
+
+<footer class="site" id="contact"><div class="wrap">
+  <a class="logo" href="/">Nicole Fragrance World</a>
+  <p style="margin:10px 0 16px;max-width:46ch">Questions about a scent, a bulk order or delivery? Message us and we will reply as soon as we can.</p>
+  <a class="btn wa" id="footWa" href="#">Chat on WhatsApp</a>
+</div></footer>
+
+<div class="veil" id="veil" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Your cart" hidden>
+  <header><h2>Your cart</h2><button class="x" style="position:static;background:var(--mist)" id="closeCart" aria-label="Close cart">&times;</button></header>
+  <div class="lines" id="lines"></div>
+  <footer><div class="totalrow"><span>Subtotal</span><span id="subtotal">₦0</span></div><a class="btn block" id="toCheckout" href="/checkout.html">Go to checkout</a></footer>
+</aside>
+
+<dialog id="pd"></dialog>
+<script src="/js/common.js"></script>
+<script src="/js/shop.js"></script>
+</body></html>

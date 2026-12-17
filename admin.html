@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#2b1148">
+<meta name="robots" content="noindex, nofollow"><title>Admin | Nicole Fragrance World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/admin.css">
+</head><body class="adm">
+
+<main id="login" class="loginbox" hidden>
+  <form id="loginForm" class="panel" autocomplete="on">
+    <h1 class="big" style="font-size:2rem">Store admin</h1>
+    <p class="sub">Nicole Fragrance World</p>
+    <div id="loginErr" class="msg" hidden role="alert"></div>
+    <div class="field"><label for="email">Gmail address</label><input id="email" type="email" inputmode="email" autocomplete="username" required></div>
+    <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div>
+    <button class="btn block" type="submit">Log in</button>
+  </form>
+</main>
+
+<div id="app" hidden>
+  <header class="site"><div class="wrap"><span class="logo">Store admin<small id="who"></small></span><button class="btn ghost sm" id="logout">Log out</button></div></header>
+  <div class="wrap content" id="content"></div>
+  <nav class="tabs" aria-label="Admin sections">
+    <button data-tab="products" aria-current="page">Products</button><button data-tab="collections">Collections</button>
+    <button data-tab="orders">Orders</button><button data-tab="account">Account</button>
+  </nav>
+</div>
+
+<dialog id="pform"><form id="productForm" class="pf" novalidate>
+  <h2 id="pfTitle">Add product</h2>
+  <div id="pfErr" class="msg" hidden role="alert"></div>
+  <div class="photo"><img id="pfPreview" alt="" hidden><label class="btn ghost sm" for="pfFile">Choose photo</label>
+    <input id="pfFile" type="file" accept="image/jpeg,image/png,image/webp" class="sr"></div>
+  <div class="field"><label for="pfName">Name</label><input id="pfName" required maxlength="120"></div>
+  <div class="field"><label for="pfDesc">Description</label><textarea id="pfDesc" maxlength="2000"></textarea></div>
+  <div class="row2">
+    <div class="field"><label for="pfPrice">Price (₦)</label><input id="pfPrice" type="number" inputmode="numeric" min="100" step="1" required></div>
+    <div class="field"><label for="pfStock">In stock</label><input id="pfStock" type="number" inputmode="numeric" min="0" step="1" required></div>
+  </div>
+  <div class="field"><label for="pfCol">Collection</label><select id="pfCol"></select></div>
+  <label class="check"><input type="checkbox" id="pfFeat"> Show in “Customer favourites”</label>
+  <div class="actions"><button class="btn" type="submit" id="pfSave">Save product</button>
+    <button class="btn ghost" type="button" id="pfCancel">Cancel</button>
+    <button class="btn ghost danger" type="button" id="pfDelete" hidden>Delete</button></div>
+</form></dialog>
+
+<script src="/js/common.js"></script><script src="/js/admin.js"></script>
+</body></html>

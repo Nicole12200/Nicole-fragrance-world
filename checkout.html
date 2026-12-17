@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#2b1148"><title>Checkout | Nicole Fragrance World</title><meta name="robots" content="noindex"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/styles.css"></head><body>
+<header class="site"><div class="wrap"><a class="logo" href="/">Nicole Fragrance World<small>Perfumes and oils</small></a><a class="btn ghost sm" href="/">Keep shopping</a></div></header>
+<main class="page"><div class="wrap">
+  <h1 class="big">Checkout</h1>
+  <div id="empty" hidden class="panel"><p>Your cart is empty.</p><p style="margin-top:12px"><a class="btn" href="/">Browse perfumes</a></p></div>
+  <div class="two" id="co">
+    <form id="form" class="panel" novalidate autocomplete="on">
+      <h2>Delivery details</h2>
+      <div id="err" class="msg" hidden role="alert"></div>
+      <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" required></div>
+      <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08012345678" required></div>
+      <div class="field"><label for="address">Delivery address</label><textarea id="address" name="address" autocomplete="street-address" required></textarea></div>
+      <div class="field"><label for="city">City and state</label><input id="city" name="city" autocomplete="address-level2" placeholder="e.g. Warri, Delta" required></div>
+      <button class="btn block" id="pay" type="submit">Pay with Paystack</button>
+      <p class="sub" style="margin:12px 0 0;font-size:.88rem">You will be taken to Paystack to pay by card, bank transfer or USSD. We never see your card details.</p>
+    </form>
+    <section class="panel" aria-label="Order summary"><h2>Order summary</h2><div id="sum"></div></section>
+  </div>
+</div></main>
+<script src="/js/common.js"></script><script src="/js/checkout.js"></script></body></html>
